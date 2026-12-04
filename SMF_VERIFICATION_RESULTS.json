@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS status\nPASS salts\nPASS prereg present\nPASS prereg hash\nPASS salts frozen\nPASS amendments preserved\nPASS deviations recorded\nPASS chain and signatures\nPASS sequences contiguous\nPASS admissions recompute\nPASS FULL library = admitted claims\nPASS sealed programs recompute\nPASS counts match\nPASS composition length\nPASS development solved\nPASS churn recompute\nPASS revocation recorded\nPASS successor wrote\nPASS poison refused\nPASS poison absent\nPASS poison ops mismatch\nPASS transport\nPASS remote compute\nPASS no memory authority\nPASS hypotheses recompute\nPASS H10 blocked\nPASS verdict\nPASS manifest signature\nPASS manifest hashes\nPASS merkle\nPASS engine withheld\nPASS no unexpected files\n33/33 checks passed",
+ "passed": true
+}
